@@ -1,0 +1,84 @@
+{
+  "id": "shiori",
+  "displayName": "栞栞 Shiori",
+  "description": "A compact Codex digital pet.",
+  "padding": {
+    "x": 2,
+    "y": 2
+  },
+  "idle": [
+    "A-站0001.png",
+    "A-站0002.png",
+    "A-站0003.png",
+    "A-站0004.png",
+    "A-站0003.png",
+    "A-站0004.png"
+  ],
+  "running-right": [
+    "A-抓起来0002.png",
+    "A-抓起来0003.png",
+    "A-抓起来0004.png",
+    "A-抓起来0005.png",
+    "A-抓起来0002.png",
+    "A-抓起来0003.png",
+    "A-抓起来0004.png",
+    "A-抓起来0005.png"
+  ],
+  "running-left": [
+    "A-抓起来0005.png",
+    "A-抓起来0004.png",
+    "A-抓起来0003.png",
+    "A-抓起来0002.png",
+    "A-抓起来0005.png",
+    "A-抓起来0004.png",
+    "A-抓起来0003.png",
+    "A-抓起来0002.png"
+  ],
+  "waving": [
+    "B-獭獭栞我们走0005.png",
+    "B-獭獭栞我们走0006.png",
+    "B-獭獭栞我们走0007.png",
+    "B-獭獭栞我们走0008.png"
+  ],
+  "jumping": [
+    "A-弹跳0001.png",
+    "A-弹跳0002.png",
+    "A-弹跳0003.png",
+    "A-弹跳0004.png",
+    "A-坐0001.png"
+  ],
+  "failed": [
+    "B-杂鱼杂鱼0001.png",
+    "B-杂鱼杂鱼0002.png",
+    "B-杂鱼杂鱼0003.png",
+    "B-杂鱼杂鱼0004.png",
+    "B-杂鱼杂鱼0005.png",
+    "B-杂鱼杂鱼0006.png",
+    "B-杂鱼杂鱼0007.png",
+    "B-杂鱼杂鱼0008.png"
+  ],
+  "waiting": [
+    "B-睡觉0001.png",
+    "B-睡觉0002.png",
+    "B-睡觉0003.png",
+    "B-睡觉0004.png",
+    "B-睡觉0005.png",
+    "B-睡觉0006.png"
+  ],
+  "running": [
+    "B-哐哐哐0001.png",
+    "B-哐哐哐0002.png",
+    "B-哐哐哐0003.png",
+    "B-哐哐哐0002.png",
+    "B-哐哐哐0003.png",
+    "B-哐哐哐0004.png"
+  ],
+  "review": [
+    "B-MUA0006.png",
+    "B-MUA0007.png",
+    "B-MUA0008.png",
+    "B-MUA0009.png",
+    "B-MUA0010.png",
+    "B-MUA0011.png"
+  ]
+}
